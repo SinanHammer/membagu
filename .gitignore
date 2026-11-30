@@ -19,6 +19,12 @@ npm-debug.log*
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# Local assistant workspaces and memories
+.workbuddy/
+.codebuddy/
+.trae/
+.claude/
 *.suo
 *.ntvs*
 *.njsproj
